@@ -13,9 +13,10 @@ for(let i = 0; i <= 10; i++){
     }
 }
 
+
 // formas de declarar variáveis
-var nome = 'Samuel'; //escopo global
-let num = 200 //escopo de bloco de código
+var nome = 'Samuel'; //escopo global. Forma antiga de criar variáveis
+let num = 200 //escopo de bloco de código. Forma moderna.
 const PI = 3.14; //criação de constantes (boa prática)
 
 
@@ -51,6 +52,8 @@ var entradaDeDados = readLine.createInterface({
     funções callback utilizadas -> function(nomeUser){} e function(emailUser){}
 
 */
+
+
 entradaDeDados.question('Digite o seu nome: ', function(nomeUser){
     console.log(`seu nome é ${nomeUser}`);
 
@@ -59,4 +62,5 @@ entradaDeDados.question('Digite o seu nome: ', function(nomeUser){
         console.log(`O email do usuário ${nomeUser} é ${emailUser}`)
     })
 });
+
 
